@@ -55,17 +55,17 @@ public class PiedraPapelTijera {
             opcion = sc.nextInt();
         }
         switch(opcion){
-            case 1: if(eleccion.equals("Papel")){System.out.println("La máquina a elegido papel,\nHas perdido");};
-            if(eleccion.equals("Piedra")){System.out.println("La máquina a elegido piedra,\nHas empatado");};
-            if(eleccion.equals("Tijera")){System.out.println("La máquina a elegido Tijera,\nHas ganado");};
+            case 1: if(eleccion.equals("Papel"))System.out.println("La máquina a elegido papel,\nHas perdido");
+            if(eleccion.equals("Piedra"))System.out.println("La máquina a elegido piedra,\nHas empatado");
+            if(eleccion.equals("Tijera"))System.out.println("La máquina a elegido Tijera,\nHas ganado");
             ; break;
-            case 2: if(eleccion.equals("Tijera")){System.out.println("La máquina a elegido tijera,\nHas perdido");}
-            if(eleccion.equals("Papel")){System.out.println("La máquina a elegido papel,\nHas empatado");};
-            if(eleccion.equals("Piedra")){System.out.println("La máquina a elegido piedra,\nHas ganado");};
+            case 2: if(eleccion.equals("Tijera"))System.out.println("La máquina a elegido tijera,\nHas perdido");
+            if(eleccion.equals("Papel"))System.out.println("La máquina a elegido papel,\nHas empatado");
+            if(eleccion.equals("Piedra"))System.out.println("La máquina a elegido piedra,\nHas ganado");
             ; break;
-              case 3: if(eleccion.equals("Piedra")){System.out.println("La máquina a elegido piedra,\nHas perdido");};
-            if(eleccion.equals("Tijera")){System.out.println("La máquina a elegido tijera,\nHas empatado");};
-            if(eleccion.equals("Papel")){System.out.println("La máquina a elegido papel,\nHas ganado");};
+              case 3: if(eleccion.equals("Piedra"))System.out.println("La máquina a elegido piedra,\nHas perdido");
+            if(eleccion.equals("Tijera"))System.out.println("La máquina a elegido tijera,\nHas empatado");
+            if(eleccion.equals("Papel"))System.out.println("La máquina a elegido papel,\nHas ganado");
             ; break;
         }}}
      

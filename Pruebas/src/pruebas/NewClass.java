@@ -10,39 +10,15 @@ import java.util.Scanner;
  *
  * @author Guillermo
  */
-public class NewClass {
-    public static int factorial(int num){
-        int factorial = num;
-        for (int i = num-1; i > 1; i--) {
-            factorial = factorial * i;
-         
-            
-            
-        }return factorial;
-            
-            
-        }
-    
-    public static int combinacion(int n, int r){
-      int combinacion = factorial(n)/(factorial(n-r)*factorial(r));
-      return combinacion;
-        
-        
-    }
-        
-    
-    
-    public static void main(String[] args) {
-        
-        System.out.println("Numeros para combinacions");
-        System.out.println("Numero 1");
-        Scanner sc = new Scanner(System.in);
-        int num = sc.nextInt();
-        System.out.println("Numero 2");
-        int num2 = sc.nextInt();
-        System.out.println(factorial(num));
-        System.out.println(factorial(num2));
-        System.out.println(combinacion(num,num2));
-    }
-    
+public class NewClass{
+public static void main(String[] args) {
+String[] datos = {"10", "abc", "30", "40"};
+int suma = 0;
+for (String d : datos) {
+int n = Integer.parseInt(d);
+suma += n;
+System.out.println("Procesado: " + d);
+}
+System.out.println("Suma total: " + suma);
+}
 }
